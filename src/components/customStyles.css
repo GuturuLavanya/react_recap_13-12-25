@@ -1,0 +1,18 @@
+
+
+.card{
+    width:800px;
+    /* height:700px;  */
+    border:1px solid black;
+    border-radius: 4px;
+    margin:5px;
+}
+
+.cardContainer{
+    display:flex;
+    flex-wrap: wrap;
+}
+Img{
+    width:50px;
+    
+}
