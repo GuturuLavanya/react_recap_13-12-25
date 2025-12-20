@@ -15,8 +15,8 @@ let content=false
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <Test /> */}
-    <CustomNavbar/>
-    <CustomCoursels/>
+    {/* <CustomNavbar/>
+    <CustomCoursels/> */}
     <Counter/>
     {/* {content?<DisplayProducts/>:<Customspinner/>} */}
     {/* <Profile />
