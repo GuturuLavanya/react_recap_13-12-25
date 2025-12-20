@@ -2,8 +2,9 @@
 
 import { Bars } from 'react-loader-spinner'
 
-export function Example() {
+function Customspinner() {
   return (
+    <div style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
     <Bars
 height="80"
 width="80"
@@ -13,5 +14,8 @@ wrapperStyle={{}}
 wrapperClass=""
 visible={true}
 />
+</div>
   )
 }
+
+export default Customspinner
